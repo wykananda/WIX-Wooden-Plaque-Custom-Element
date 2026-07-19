@@ -9,9 +9,11 @@ class WoodenPlaqueContainer extends HTMLElement {
         const backgroundColor = this.getAttribute('background-color') || '#ffffff00';
         const backgroundUrl = this.getAttribute('background-url') || 'https://static.wixstatic.com/media/185199_b117ab83151744cfa98fa49c1eef4725~mv2.webp';
         const color = this.getAttribute('color') || '#333';
-        const fontSize = this.getAttribute('font-size') || '16px';
+        const fontSize = this.getAttribute('font-size') || 'clamp(1rem, 3vw, 2rem)';
         const fontWeight = this.getAttribute('font-weight') || 'regular';
         const fontFamily = this.getAttribute('font-family') || 'avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif';
+        const textAlign = this.getAttribute('text-align') || 'left';
+        const textShadow = this.getAttribute('text-shadow') || '1px 1px 1px rgba(255, 255, 255, 0.8), -1px -1px 1px rgba(0, 0, 0, 0.4)';
         const padding = this.getAttribute('padding') || '40px';
         const content = `
             <style>
@@ -28,10 +30,7 @@ class WoodenPlaqueContainer extends HTMLElement {
                     border-radius: 4px 6px 5px 3px; /* Slightly irregular to look handmade */
 
                     background-color: ${backgroundColor}; /* Old-fashioned paper color */
-                    color: ${color}; /* Dark brown rustic text */
-                    font-family: ${fontFamily};
-                    font-weight: ${fontWeight};
-                    font-size: ${fontSize};
+                    
         
                     /* Beveling effects, chiseled edges, and drop shadow */
                     box-shadow: 
@@ -42,8 +41,7 @@ class WoodenPlaqueContainer extends HTMLElement {
                     
                     display: flex;
                     justify-content: center;
-                    align-items: center;
-                    padding: ${padding};
+                    align-items: center;                   
                     box-sizing: border-box;
                     overflow: hidden; /* Keeps the pseudo-element contained */
                 }
@@ -110,16 +108,18 @@ class WoodenPlaqueContainer extends HTMLElement {
         
                 /* Dynamic Text Layer inside the plaque */
                 .plaque-content {
-                    color: #2b1d0c;
-                    text-align: center;
-                    font-weight: 700;
-                    font-size: clamp(1.2rem, 3vw, 2.2rem);
-                    /* Soft chiseled/engraved text effect */
-                    text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.3), -1px -1px 1px rgba(0, 0, 0, 0.4);
                     z-index: 1;
-                    pointer-events: none;
+                    /* pointer-events: none;
                     max-width: 80%;
-                    letter-spacing: 1px;
+                    letter-spacing: 1px; */
+
+                    color: ${color}; /* Dark brown rustic text */
+                    font-family: ${fontFamily};
+                    font-weight: ${fontWeight};
+                    font-size: ${fontSize};
+                    text-align: ${textAlign};
+                    text-shadow: ${textShadow};
+                    padding: ${padding};
                 }
             </style>
             <div class="wooden-plaque">
