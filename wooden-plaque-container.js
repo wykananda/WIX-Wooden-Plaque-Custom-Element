@@ -9,12 +9,12 @@ class WoodenPlaqueContainer extends HTMLElement {
         const backgroundColor = this.getAttribute('background-color') || '#ffffff00';
         const backgroundUrl = this.getAttribute('background-url') || 'https://static.wixstatic.com/media/185199_b117ab83151744cfa98fa49c1eef4725~mv2.webp';
         const color = this.getAttribute('color') || '#333';
-        const fontSize = this.getAttribute('font-size') || '5cqw'; /* 5% of the container's width */
+        const fontSize = this.getAttribute('font-size') || '3.5cqw'; /* 3.5% of the container's width */
         const fontWeight = this.getAttribute('font-weight') || 'normal';
         const fontFamily = this.getAttribute('font-family') || 'avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif';
         const textAlign = this.getAttribute('text-align') || 'left';
         const textShadow = this.getAttribute('text-shadow') || '1px 1px 1px rgba(255, 255, 255, 0.8), -1px -1px 1px rgba(0, 0, 0, 0.4)';
-        const padding = this.getAttribute('padding') || '3%';
+        const padding = this.getAttribute('padding') || '10%';
         const content = `
             <style>
                /* The Wooden Plaque Container */
