@@ -6,7 +6,7 @@ class WoodenPlaqueContainer extends HTMLElement {
 
     connectedCallback() {
         const plaqueText = this.getAttribute('text') || 'Text goes here using the "text" attribute.';
-        const backgroundColor = this.getAttribute('background-color') || '#fff';
+        const backgroundColor = this.getAttribute('background-color') || '#ffffff00';
         const backgroundUrl = this.getAttribute('background-url') || 'https://static.wixstatic.com/media/185199_b117ab83151744cfa98fa49c1eef4725~mv2.webp';
         const color = this.getAttribute('color') || '#333';
         const fontSize = this.getAttribute('font-size') || '16px';
