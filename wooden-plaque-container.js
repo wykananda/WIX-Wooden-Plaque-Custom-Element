@@ -9,18 +9,18 @@ class WoodenPlaqueContainer extends HTMLElement {
         const backgroundColor = this.getAttribute('background-color') || '#ffffff00';
         const backgroundUrl = this.getAttribute('background-url') || 'https://static.wixstatic.com/media/185199_b117ab83151744cfa98fa49c1eef4725~mv2.webp';
         const color = this.getAttribute('color') || '#333';
-        const fontSize = this.getAttribute('font-size') || 'clamp(1rem, 3vw, 2rem)';
-        const fontWeight = this.getAttribute('font-weight') || 'regular';
+        const fontSize = this.getAttribute('font-size') || '5cqw'; /* 5% of the container's width */
+        const fontWeight = this.getAttribute('font-weight') || 'normal';
         const fontFamily = this.getAttribute('font-family') || 'avenir next, avenir, segoe ui, helvetica neue, helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif';
         const textAlign = this.getAttribute('text-align') || 'left';
         const textShadow = this.getAttribute('text-shadow') || '1px 1px 1px rgba(255, 255, 255, 0.8), -1px -1px 1px rgba(0, 0, 0, 0.4)';
-        const padding = this.getAttribute('padding') || '40px';
+        const padding = this.getAttribute('padding') || '3%';
         const content = `
             <style>
                /* The Wooden Plaque Container */
                 .wooden-plaque {
                     /* Establish a containment context for both inline and block sizes */
-                    container-type: size;
+                    container-type: inline-size;
                   
                     flex: 1;
                   
@@ -54,7 +54,7 @@ class WoodenPlaqueContainer extends HTMLElement {
                   left: 0;
                   width: 100%;
                   height: 100%;
-                  z-index: -1; /* Keeps it behind text/bolts */
+                  z-index: 0; /* Keeps it behind text/bolts */
         
                   background: url('${backgroundUrl}');
                   background-size: cover;
