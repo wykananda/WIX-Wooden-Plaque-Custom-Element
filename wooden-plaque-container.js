@@ -15,6 +15,7 @@ class WoodenPlaqueContainer extends HTMLElement {
         const textAlign = this.getAttribute('text-align') || 'left';
         const textShadow = this.getAttribute('text-shadow') || '1px 1px 1px rgba(255, 255, 255, 0.8), -1px -1px 1px rgba(0, 0, 0, 0.4)';
         const padding = this.getAttribute('padding') || '10%';
+        const lineHeight = this.getAttribute('line-height') || 'auto';
         const content = `
             <style>
                /* The Wooden Plaque Container */
@@ -120,6 +121,7 @@ class WoodenPlaqueContainer extends HTMLElement {
                     text-align: ${textAlign};
                     text-shadow: ${textShadow};
                     padding: ${padding};
+                    line-height: ${lineHeight};
                 }
             </style>
             <div class="wooden-plaque">
