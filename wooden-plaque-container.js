@@ -70,9 +70,9 @@ class WoodenPlaqueContainer extends HTMLElement {
                 /* General Bolt Base (Rust Leakage Stains) */
                 .bolt {
                     position: absolute;
-                    width: 4.5%;
-                    min-width: 22px;
-                    max-width: 35px;
+                    width: 3.0%;
+                    min-width: 12px;
+                    max-width: 28px;
                     aspect-ratio: 1;
                     border-radius: 50%;
                     
