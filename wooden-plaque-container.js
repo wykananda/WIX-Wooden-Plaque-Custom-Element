@@ -16,6 +16,7 @@ class WoodenPlaqueContainer extends HTMLElement {
         const textShadow = this.getAttribute('text-shadow') || '1px 1px 1px rgba(255, 255, 255, 0.8), -1px -1px 1px rgba(0, 0, 0, 0.4)';
         const padding = this.getAttribute('padding') || '10%';
         const lineHeight = this.getAttribute('line-height') || 'auto';
+        const backgroundFilter = this.getAttribute('filter') || 'grayscale(70%) opacity(40%)';
         const content = `
             <style>
                /* The Wooden Plaque Container */
@@ -62,7 +63,7 @@ class WoodenPlaqueContainer extends HTMLElement {
                   background-position: center;
         
                   /* Boost the brightness past 100% */
-                  filter: grayscale(70%) opacity(40%); 
+                  filter: ${backgroundFilter}; 
         
                   /* OR you can use opacity if you want the body background color to bleed through:
                   filter: opacity(0.7); */
